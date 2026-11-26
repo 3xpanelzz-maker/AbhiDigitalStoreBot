@@ -1,0 +1,14 @@
+services:
+  - type: worker
+    name: abhi-digital-store-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    plan: starter
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_ID
+        value: "6327738710"
+      - key: UPI_ID
+        value: "6294882629@fam"
