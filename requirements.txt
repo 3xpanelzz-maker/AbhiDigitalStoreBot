@@ -1,2 +1,5 @@
 python-telegram-bot==21.10
 qrcode[pil]==8.0
+python-telegram-bot==21.10
+qrcode[pil]==8.0
+gunicorn
